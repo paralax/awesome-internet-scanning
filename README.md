@@ -26,6 +26,7 @@ Discover more awesome lists at [sindresorhus/awesome](https://github.com/sindres
 - [masscan](https://github.com/robertdavidgraham/masscan) - TCP port scanner, spews SYN packets asynchronously, scanning entire Internet in under 5 minutes.
 - [netscanner](https://github.com/R4yGM/netscanner) - netscanner - TCP/UDP scanner to find open or closed ports
 - [nmap](https://github.com/nmap/nmap) - the Network Mapper. Github mirror of official SVN repository. https://svn.nmap.org/
+- [RustScan](https://github.com/RustScan/RustScan) - Fast port scanner written in Rust that finds open ports quickly and can pipe results into Nmap.
 - [sx](https://github.com/v-byte-cpu/sx) - Fast, modern, easy-to-use network scanner (ARP/TCP/UDP/SOCKS5, etc.)
 - [tcpcap](https://github.com/NycolazSec/tcpcat) - Enterprise-Grade Network Reconnaissance & Vulnerability Intelligence Platform
 - [xmap](https://github.com/idealeer/xmap) - XMap is a fast network scanner designed for performing Internet-wide IPv6 & IPv4 network research scanning
